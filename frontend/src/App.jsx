@@ -16,6 +16,7 @@ import SellerDisclosure from '@/pages/SellerDisclosure';
 import FSBOChecklist from '@/pages/FSBOChecklist';
 import BuyerDisclosureView from '@/pages/BuyerDisclosureView';
 import PrivacyPolicyPage from '@/pages/PrivacyPolicyPage';
+import DeleteAccountPage from '@/pages/DeleteAccountPage';
 
 // Protected Route Component
 import ProtectedRoute from '@/components/shared/ProtectedRoute';
@@ -32,6 +33,7 @@ function App() {
           <Route path="/forgot-password" element={<ForgotPasswordPage />} />
           <Route path="/reset-password" element={<ResetPasswordPage />} />
           <Route path="/privacy" element={<PrivacyPolicyPage />} />
+          <Route path="/delete-account" element={<DeleteAccountPage />} />
 
           {/* Protected Routes - Buyer */}
           <Route
